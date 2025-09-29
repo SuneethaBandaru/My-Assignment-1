@@ -1,0 +1,88 @@
+/* About page container for branches */
+.about-branches {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  width: 100%;
+}
+
+.about-branches > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+
+.about-branches img {
+  width: 220px;
+  height: 120px;
+  border-radius: 8px 8px 0 0;
+}
+
+.branch {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.branch * {
+  margin-bottom: 12px;
+}
+
+.branch h3 {
+  padding: 6px 8px;
+  background-color: #ff7200;
+  color: #fff;
+  border-radius: 6px;
+  margin-bottom: -20px;
+  z-index: 8888;
+  text-align: center;
+  width: fit-content;
+}
+
+/* Responsive styles */
+
+/* For screens 600px and wider */
+@media only screen and (min-width: 600px) {
+   .header {
+     flex-wrap: wrap;
+  }
+  .about-branches > div {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .branch {
+    margin-bottom: 0;
+  }
+}
+
+/* For screens 780px and wider */
+@media only screen and (min-width: 780px) {
+  .header {
+     flex-wrap: wrap;
+  }
+  .content {
+    display: flex;
+    gap: 40px;
+  }
+
+  .content section, .content img {
+    flex: 1;
+  }
+
+  
+  .content > * {
+    margin-bottom: 44px;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
+}
