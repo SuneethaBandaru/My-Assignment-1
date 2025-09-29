@@ -1,23 +1,22 @@
-/* Reset and box-sizing */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
-html {
-  height: 100vh;
+
+html, body {
+  height: 100%;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
   display: flex;
+  font-family: Arial, sans-serif;
   flex-direction: column;
+  line-height: 1.6;
   min-height: 100vh;
-  justify-content: start;
 }
 
-/* Container for all page content */
+/* Layout Containers */
 .main {
   flex: 1;
   max-width: 1200px;
@@ -26,101 +25,98 @@ body {
   width: 90%;
 }
 
-/* Header and Navbar */
+/* Header & Navbar */
 header {
-  width: 100%;
-  background-color: #7681b3;
-  padding: 10px 0;
   border-bottom: 2px solid #ddd;
+  background: #7681b3;
+  padding: 10px 0;
+  width: 100%;
 }
 
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 .logo {
-  font-size: 1.8rem;
   color: #0d49ee;
   font-weight: bold;
+  font-size: 1.8rem;
 }
 
 nav ul {
-  list-style: none;
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
+  list-style: none;
 }
 
 nav ul li a {
-  text-decoration: none;
+  border-radius: 4px;
   color: #0d49ee;
   font-weight: bold;
   padding: 6px 12px;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
+  transition: 0.3s ease;
+  text-decoration: none;
 }
 
 nav ul li a:hover,
 nav ul li a.active {
-  background-color: #ff7200;
-  color: white;
+  background: #ff7200;
+  color: #fff;
 }
 
-/* Responsive images */
+/* Content */
 .responsive-image {
-  max-width: 100%;
-  height: auto;
   display: block;
+  height: auto;
   margin: 20px 0;
+  max-width: 100%;
 }
 
-/* Content styling */
 .content h1,
 .content h2 {
-  margin-bottom: 15px;
   color: #333;
+  margin-bottom: 15px;
 }
 
 .content p {
-  margin-bottom: 20px;
   color: #555;
+  margin-bottom: 20px;
 }
+
+/* About page css */
 
 .about-branches {
+  align-items: center;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
   padding: 16px;
-}
-
-.about-branches h1 {
-  margin-bottom: 16px;
+  text-align: center;
 }
 
 .about-branches img {
-  width: 220px;
-  height: 120px;
   border-radius: 8px 8px 0 0;
+  height: 120px;
+  width: 220px;
 }
 
 .about-branches > div {
+  align-items: center;
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
-  align-items: center;
   width: 100%;
 }
 
 .branch {
+  align-items: center;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
 }
 
 .branch * {
@@ -128,12 +124,12 @@ nav ul li a.active {
 }
 
 .branch h3 {
-  padding: 6px 8px;
-  background-color: #ff7200;
-  color: #fff;
+  background: #ff7200;
   border-radius: 6px;
+  color: #fff;
   margin-bottom: -20px;
-  z-index: 8888;
+  padding: 6px 8px;
+  z-index: 1;
 }
 
 .first-heading {
@@ -142,88 +138,81 @@ nav ul li a.active {
 
 /* Footer */
 footer.footer {
-  width: 100%;
-  background-color: #7681b3;
+  background: #7681b3;
+  border-top: 2px solid #ddd;
   color: #0d49ee;
-  text-align: center;
-  padding: 12px 0;
   font-size: 1.2rem;
   margin-top: auto;
-  border-top: 2px solid #ddd;
+  padding: 12px 0;
+  text-align: center;
+  width: 100%;
 }
 
 .social-media {
-  display: flex;
   align-items: center;
-  padding: 5px;
-  text-align: center;
+  display: flex;
   flex-direction: column-reverse;
+  padding: 5px;
 }
 
 .social-media ul li {
-  list-style-type: none;
-  display: block;
   color: #0d49ee;
-  line-height: 10px;
+  list-style: none;
+  line-height: 1.5;
 }
 
 .social-media a {
   color: #0d49ee;
+  margin: 0 5px;
   text-decoration: none;
-  margin: 0px 5px;
 }
 
-/* Background image for home page */
 .home-bg {
-  background-image: url("../images/background.jpg");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  padding: 60px 20px;
+  background: url("../images/background.jpg") center/cover no-repeat;
   color: #000;
+  padding: 60px 20px;
 }
 
-/* Contact form */
+/* Forms */
 form {
-  max-width: 600px;
-  margin: 20px 0;
   display: flex;
   flex-direction: column;
   gap: 15px;
+  max-width: 600px;
+  margin: 20px 0;
 }
 
 form label {
   font-weight: bold;
 }
 
-form input[type="name"],
-form input[type="number"],
-form input[type="email"],
+form input,
 form textarea {
-  padding: 10px;
-  font-size: 1rem;
   border: 1px solid #ccc;
   border-radius: 4px;
+  font-size: 1rem;
+  padding: 10px;
   resize: vertical;
 }
 
 form button {
-  width: 150px;
-  padding: 10px;
-  background-color: #0d49ee;
-  color: white;
+  background: #0d49ee;
   border: none;
   border-radius: 4px;
-  font-weight: bold;
+  color: #fff;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  font-weight: bold;
+  padding: 10px;
+  transition: 0.3s ease;
+  width: 150px;
 }
 
 form button:hover {
-  background-color: #ff7200;
+  background: #ff7200;
 }
 
-/* Flexbox for layout on larger screens */
+/* Media Queries */
+
 @media only screen and (min-width: 780px) {
   .content {
     display: flex;
@@ -233,23 +222,24 @@ form button:hover {
   .content img {
     flex: 1;
   }
-
-  div {
-    margin-bottom: 44px;
-  }
-
   .about-branches > div {
     flex-direction: row;
-  }
-  .footer {
-    flex-wrap: wrap;
   }
 }
 
 @media only screen and (max-width: 600px) {
-  .courses-types {
-    flex-direction: column;
+  .navbar {
     align-items: center;
+    flex-direction: column;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+  .courses-types {
+    align-items: center;
+    flex-direction: column;
   }
   .course-names {
     max-width: 90%;
